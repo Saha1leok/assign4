@@ -1,0 +1,10 @@
+dataset,n,edges,components,cond_nodes,elapsed_ns,dfs_visits,dfs_edges,kahn_pops,kahn_pushes,dagsp_relaxations,critical_length
+medium2.json,15,14,15,15,633292,15,14,30,28,28,18
+medium3.json,10,9,5,5,45458,10,9,10,4,0,0
+small2.json,6,5,4,4,37208,6,5,8,4,4,5
+large1.json,25,24,25,25,151833,25,24,50,48,48,28
+small3.json,7,6,7,7,44125,7,6,14,12,12,6
+large3.json,22,21,20,20,80917,22,21,40,36,34,17
+large2.json,30,29,27,27,107083,30,29,54,50,50,28
+tasks.json,8,7,6,6,32375,8,7,12,8,6,8
+medium1.json,12,11,8,8,36916,12,11,16,10,10,8
